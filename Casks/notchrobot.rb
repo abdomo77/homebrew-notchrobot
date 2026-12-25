@@ -1,6 +1,6 @@
 cask "notchrobot" do
-  version "2.6"
-  sha256 "2c0fc053eb9577ded1eec29c15e086a524c95e36bbe55f4838095486475a846f"
+  version "2.7"
+  sha256 "1522b1df9a2a9a7dc7bfc0bb37354e0ae9959f5546c27f58d381d40b9f2fc369"
 
   url "https://github.com/abdomo77/NotchRobot/releases/download/v#{version}/NotchRobot.zip"
   name "NotchRobot"
